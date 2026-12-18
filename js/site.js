@@ -107,7 +107,7 @@
 
   var motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window;
   if (motionOk) {
-    var nodes = document.querySelectorAll(".hero-grid > *, .section-head, .principle, .product, .reason, .form-card, .page-intro, .legal");
+    var nodes = document.querySelectorAll("[data-reveal], .legal");
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;

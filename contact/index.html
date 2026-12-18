@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Get in Touch — Z Technologies</title>
+  <title>Contact — Z Technologies</title>
   <meta name="description" content="Contact Z Technologies Limited at info@ztechnologiesltd.com.">
   <link rel="canonical" href="https://ztechnologiesltd.com/contact/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Get in Touch — Z Technologies">
-  <meta property="og:description" content="Questions, partnership ideas, and product enquiries for Z Technologies.">
+  <meta property="og:title" content="Contact — Z Technologies">
+  <meta property="og:description" content="Questions, partnership ideas and product enquiries for Z Technologies.">
   <meta property="og:url" content="https://ztechnologiesltd.com/contact/">
   <meta property="og:site_name" content="Z Technologies">
   <meta property="og:image" content="https://ztechnologiesltd.com/img/og-image.png">
@@ -16,7 +16,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Z Technologies Limited: software products powered by technology and AI">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#2f353c">
+  <meta name="theme-color" content="#12161a">
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,41 +41,55 @@
   </header>
   <main id="content">
     <section class="page-intro">
-      <div class="shell narrow">
-        <p class="kicker">Get in Touch</p>
-        <h1>Let's Build Something Meaningful.</h1>
-        <p class="lede">Have a question, a partnership idea, or an opportunity to discuss? Get in touch with Z Technologies.</p>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell">
+        <p class="kicker" data-reveal>Contact</p>
+        <h1 data-reveal>Let&rsquo;s build something meaningful.</h1>
+        <p class="lede" data-reveal>Questions, partnerships, opportunities, or curiosity about what we&rsquo;re building. Send us a note.</p>
       </div>
     </section>
     <section class="section">
-      <div class="shell narrow form-card">
-        <p>Write to <a href="mailto:info@ztechnologiesltd.com">info@ztechnologiesltd.com</a>. No phone number or office address is published.</p>
-        <form class="form-grid" action="mailto:info@ztechnologiesltd.com" method="post" enctype="text/plain" data-contact-form novalidate>
-          <div class="form-row">
-            <div>
-              <label for="name">Full name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required>
-              <p class="field-error" data-error="name"></p>
+      <div class="shell contact-layout">
+        <div class="contact-aside" data-reveal>
+          <h2>Write to us directly</h2>
+          <p><a class="email-link" href="mailto:info@ztechnologiesltd.com">info@ztechnologiesltd.com</a></p>
+          <p>Email is the best way to reach us. No phone number or office address is published yet.</p>
+          <ul class="topics">
+            <li><strong>Product questions</strong><span>Stack, Stratum or Manifest.AI.</span></li>
+            <li><strong>Partnerships</strong><span>Working together on something that matters.</span></li>
+            <li><strong>Everything else</strong><span>Press, events or an idea you want to share.</span></li>
+          </ul>
+        </div>
+        <div class="form-card" data-reveal>
+          <p>The form opens a draft in your email app, addressed to us.</p>
+          <form class="form-grid" action="mailto:info@ztechnologiesltd.com" method="post" enctype="text/plain" data-contact-form novalidate>
+            <div class="form-row">
+              <div>
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <p class="field-error" data-error="name"></p>
+              </div>
+              <div>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+                <p class="field-error" data-error="email"></p>
+              </div>
             </div>
             <div>
-              <label for="email">Email address</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-              <p class="field-error" data-error="email"></p>
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" required>
+              <p class="field-error" data-error="subject"></p>
             </div>
-          </div>
-          <div>
-            <label for="subject">Subject</label>
-            <input id="subject" name="subject" type="text" required>
-            <p class="field-error" data-error="subject"></p>
-          </div>
-          <div>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-            <p class="field-error" data-error="message"></p>
-          </div>
-          <p class="form-status" data-form-status role="status" hidden></p>
-          <div><button class="btn btn-primary" type="submit">Send message</button></div>
-        </form>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+              <p class="field-error" data-error="message"></p>
+            </div>
+            <p class="form-status" data-form-status role="status" hidden></p>
+            <div><button class="btn btn-primary" type="submit">Send message <span class="btn-arrow" aria-hidden="true">&rarr;</span></button></div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -83,7 +97,7 @@
     <div class="shell footer-grid">
       <div>
         <a class="wordmark" href="/"><span class="mark" aria-hidden="true"><img src="/img/monogram.png" alt="" width="44" height="44"></span><span class="wordmark-text"><span class="wordmark-name">Z Technologies</span><span class="wordmark-legal">Limited</span></span></a>
-        <p>Z Technologies Limited builds software products that solve real problems.</p>
+        <p>A Nigerian software company building products that do real work.</p>
       </div>
       <div>
         <h2>Company</h2>
@@ -111,7 +125,10 @@
         </ul>
       </div>
     </div>
-    <div class="shell"><p class="legal-line">© <span data-year>2026</span> Z Technologies Limited.</p></div>
+    <div class="shell">
+      <p class="footer-giant" aria-hidden="true">Z Technologies<span>.</span></p>
+      <p class="legal-line"><span>&copy; <span data-year>2026</span> Z Technologies Limited.</span><span>Based in Nigeria.</span></p>
+    </div>
   </footer>
   <script src="/js/site.js"></script>
 </body>
