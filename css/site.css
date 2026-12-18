@@ -679,6 +679,8 @@ h3 { margin: 0; font-size: 1.4rem; line-height: 1.15; font-weight: 640; letter-s
 
 .section.flush { padding-top: 0; }
 
+.section-white { background: var(--surface); border-bottom: 1px solid var(--line); }
+
 .section-dark { background: var(--ink); color: var(--on-dark); }
 
 .section-head {
