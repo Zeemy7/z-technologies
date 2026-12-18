@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products — Z Technologies</title>
-  <meta name="description" content="Stack, Stratum and Manifest.AI: software products from Z Technologies Limited.">
+  <meta name="description" content="Stack, Stratum, Manifest.AI and TRAQ: software products from Z Technologies Limited.">
   <link rel="canonical" href="https://ztechnologiesltd.com/products/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Products — Z Technologies">
-  <meta property="og:description" content="Stack, Stratum and Manifest.AI, products of Z Technologies.">
+  <meta property="og:description" content="Stack, Stratum, Manifest.AI and TRAQ, products of Z Technologies.">
   <meta property="og:url" content="https://ztechnologiesltd.com/products/">
   <meta property="og:site_name" content="Z Technologies">
   <meta property="og:image" content="https://ztechnologiesltd.com/img/og-image.png">
@@ -19,9 +19,8 @@
   <meta name="theme-color" content="#12161a">
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -45,8 +44,8 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="shell">
         <p class="kicker" data-reveal>Products</p>
-        <h1 data-reveal>Three products. One standard.</h1>
-        <p class="lede" data-reveal>Stack, Stratum and Manifest.AI are built and run by Z Technologies Limited. Public launch links aren&rsquo;t on this site yet, so ask us about any of them.</p>
+        <h1 data-reveal>Four products. One standard.</h1>
+        <p class="lede" data-reveal>Stack, Stratum, Manifest.AI and TRAQ are built and run by Z Technologies Limited. Public launch links aren&rsquo;t on this site yet, so ask us about any of them.</p>
       </div>
     </section>
     <section class="section">
@@ -62,24 +61,12 @@
               <li>See one combined balance</li>
               <li>Pay or transfer from whichever account you choose</li>
             </ul>
-            <p class="note">Your money stays in your bank accounts. Stack is where you see them together.</p>
+            <p class="note">Your money stays in your bank accounts. Stack is where you see them together. Names and account numbers on the screen are examples.</p>
             <div class="actions"><a class="btn btn-primary" href="/contact/?topic=Stack">Ask about Stack <span class="btn-arrow" aria-hidden="true">&rarr;</span></a></div>
           </div>
-          <div class="feature-visual" aria-hidden="true">
-            <div class="mock phone">
-            <div class="phone-screen">
-              <div class="balance-card">
-                <span class="mock-label">Total balance &middot; 3 banks</span>
-                <span class="balance">&#8358;2,480,350</span>
-                <span class="balance-meta">All your accounts, one view</span>
-              </div>
-              <ul class="accounts">
-                <li><span class="acct-dot d1"></span><span>Salary</span><span>&#8358;1,204,000</span></li>
-                <li><span class="acct-dot d2"></span><span>Savings</span><span>&#8358;980,350</span></li>
-                <li><span class="acct-dot d3"></span><span>Business</span><span>&#8358;296,000</span></li>
-              </ul>
-              <span class="phone-cta">Pay from Savings</span>
-            </div>
+          <div class="feature-visual has-shot">
+            <div class="mock phone phone-shot">
+            <div class="phone-screen"><img src="/img/products/stack-app.webp" alt="Stack&rsquo;s home screen: one combined balance across five connected bank accounts, with each account listed below" width="758" height="1601" loading="lazy" decoding="async"></div>
           </div>
           </div>
         </article>
@@ -128,6 +115,45 @@
           </figure>
           </div>
         </article>
+        <article class="feature reverse" id="traq" data-reveal>
+          <div class="feature-copy">
+            <p class="tile-name">Logistics &middot; Truck tracking</p>
+            <h2>TRAQ</h2>
+            <p class="feature-tagline">Every truck, every trip, in view.</p>
+            <p class="feature-body">A truck-tracking platform for companies that move goods and the transporters who carry them. Follow each trip on a live map from pickup to delivery.</p>
+            <ul class="checks">
+              <li>Live map of every trip, from departure to delivery</li>
+              <li>Alerts when a truck goes off route, stops, goes offline or runs late</li>
+              <li>A portal for transporters to see their trucks and bookings</li>
+            </ul>
+            <p class="note">TRAQ works with trackers that Z Technologies fits to partner transporters&rsquo; trucks.</p>
+            <div class="actions"><a class="btn btn-primary" href="/contact/?topic=TRAQ">Ask about TRAQ <span class="btn-arrow" aria-hidden="true">&rarr;</span></a></div>
+          </div>
+          <div class="feature-visual dark" aria-hidden="true">
+            <div class="traq-stack"><div class="mock map-card">
+            <div class="map-head">
+              <div><span class="mock-label">Trip &middot; In transit</span><span class="chart-title">Lagos &rarr; Kano</span></div>
+              <span class="status-chip">On route</span>
+            </div>
+            <svg class="map" viewBox="0 0 300 180">
+              <rect width="300" height="180" rx="10" fill="#eef1e6"/>
+              <path d="M0 40 C60 52 90 20 150 34 S250 70 300 50 M0 120 C70 110 110 150 170 136 S260 98 300 112 M60 0 C70 60 40 110 64 180 M200 0 C186 60 230 120 210 180" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+              <path d="M36 150 C70 130 92 128 118 104 S160 70 196 66 238 40 262 28" fill="none" stroke="#c3c8bd" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/>
+              <path d="M36 150 C70 130 92 128 118 104 S150 78 168 72" fill="none" stroke="#4d6200" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="36" cy="150" r="7" fill="#ffffff" stroke="#12161a" stroke-width="3"/>
+              <path d="M262 14 c-8 0 -13 6 -13 13 c0 9 13 21 13 21 s13 -12 13 -21 c0 -7 -5 -13 -13 -13z" fill="#12161a"/>
+              <circle cx="262" cy="27" r="4.5" fill="#c8e62a"/>
+              <circle cx="168" cy="72" r="15" fill="#c8e62a" fill-opacity=".35"/>
+              <circle cx="168" cy="72" r="8" fill="#c8e62a" stroke="#12161a" stroke-width="2.5"/>
+            </svg>
+            <div class="map-foot">
+              <div><span class="mock-label">Truck</span><strong>Truck 12</strong></div>
+              <div><span class="mock-label">Expected</span><strong>Tomorrow, 14:20</strong></div>
+              <div><span class="mock-label">Updated</span><strong>1 min ago</strong></div>
+            </div>
+          </div><div class="mock alert-toast"><span class="alert-dot"></span><div><strong>Truck 12 stopped</strong><span>No movement for 1 hour &middot; Lokoja</span></div></div></div>
+          </div>
+        </article>
       </div>
     </section>
     <section class="section">
@@ -164,6 +190,7 @@
           <li><a href="/products/#stack">Stack</a></li>
           <li><a href="/products/#stratum">Stratum</a></li>
           <li><a href="/products/#manifest">Manifest.AI</a></li>
+          <li><a href="/products/#traq">TRAQ</a></li>
         </ul>
       </div>
       <div>
