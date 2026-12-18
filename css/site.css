@@ -679,7 +679,39 @@ h3 { margin: 0; font-size: 1.4rem; line-height: 1.15; font-weight: 640; letter-s
 
 .section.flush { padding-top: 0; }
 
-.section-white { background: var(--surface); border-bottom: 1px solid var(--line); }
+.section-white {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Faded backdrop: lime glow plus a dot grid that fades out */
+.section-white::before,
+.section-white::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.section-white::before {
+  width: 900px;
+  height: 900px;
+  right: -260px;
+  top: -320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 230, 42, 0.3), rgba(200, 230, 42, 0) 62%);
+}
+
+.section-white::after {
+  inset: 0;
+  background-image: radial-gradient(rgba(18, 22, 26, 0.2) 1.2px, transparent 1.4px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 60% 70% at 78% 30%, #000 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 60% 70% at 78% 30%, #000 0%, transparent 70%);
+}
 
 .section-dark { background: var(--ink); color: var(--on-dark); }
 
