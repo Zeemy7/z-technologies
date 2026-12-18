@@ -97,7 +97,10 @@
       var body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
       var href = "mailto:info@ztechnologiesltd.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 
-      if (status) status.hidden = true;
+      if (status) {
+        status.textContent = "Your email app should open with this message ready to send. If it doesn't, write to info@ztechnologiesltd.com directly.";
+        status.hidden = false;
+      }
       window.location.href = href;
     });
   });
